@@ -104,18 +104,21 @@
 
 /* Extra team cards match the 3-up grid and official typography */
 .elementor-element-blossoms,
-.elementor-element-kyle-anderson {
+.elementor-element-kyle-anderson,
+.elementor-element-little-dog {
   width: var(--container-widget-width, calc(33.33% - 16px));
   max-width: calc(33.33% - 16px);
   --container-widget-width: calc(33.33% - 16px);
   --container-widget-flex-grow: 0;
 }
 .elementor-element-blossoms .elementor-image-box-wrapper,
-.elementor-element-kyle-anderson .elementor-image-box-wrapper {
+.elementor-element-kyle-anderson .elementor-image-box-wrapper,
+.elementor-element-little-dog .elementor-image-box-wrapper {
   text-align: start;
 }
 .elementor-element-blossoms .elementor-image-box-title,
-.elementor-element-kyle-anderson .elementor-image-box-title {
+.elementor-element-kyle-anderson .elementor-image-box-title,
+.elementor-element-little-dog .elementor-image-box-title {
   margin-bottom: 8px;
   font-family: "Prompt", Sans-serif;
   font-size: 18px;
@@ -133,12 +136,14 @@
   letter-spacing: 2px;
 }
 .elementor-element-blossoms .elementor-image-box-wrapper .elementor-image-box-img,
-.elementor-element-kyle-anderson .elementor-image-box-wrapper .elementor-image-box-img {
+.elementor-element-kyle-anderson .elementor-image-box-wrapper .elementor-image-box-img,
+.elementor-element-little-dog .elementor-image-box-wrapper .elementor-image-box-img {
   width: 100%;
 }
 @media (max-width: 767px) {
   .elementor-element-blossoms,
-  .elementor-element-kyle-anderson {
+  .elementor-element-kyle-anderson,
+  .elementor-element-little-dog {
     width: 100%;
     max-width: 100%;
   }
