@@ -1,0 +1,145 @@
+
+/* Local overrides for the static About copy */
+
+/* Team photos fill the square slot the way Elementor headshots do */
+.elementor-widget-image-box .elementor-image-box-img {
+  width: 100%;
+}
+.elementor-widget-image-box .elementor-image-box-img img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+/* Kyle's second photo sits directly under the headshot, same width and crop */
+.team-kyle-photos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+.team-kyle-photos figure {
+  margin: 0;
+  width: 100%;
+}
+.team-kyle-photos img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+/* Simple mobile nav (Elementor JS is stripped) */
+@media (max-width: 1024px) {
+  .elementor-menu-toggle {
+    cursor: pointer;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+  .elementor-nav-menu--dropdown.elementor-nav-menu__container {
+    display: none;
+  }
+  .elementor-menu-toggle[aria-expanded="true"] + .elementor-nav-menu--dropdown,
+  .elementor-nav-menu--dropdown.is-open {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    background: #fff;
+  }
+}
+
+/* Carousel: hide off-screen slides until JS runs; still show first testimonial */
+.elementor-widget-loop-carousel .swiper-wrapper {
+  display: flex;
+  overflow: hidden;
+}
+.elementor-widget-loop-carousel .swiper-slide {
+  flex: 0 0 100%;
+  min-width: 100%;
+  box-sizing: border-box;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .elementor-widget-loop-carousel .swiper-slide {
+    flex-basis: 50%;
+    min-width: 50%;
+  }
+}
+.elementor-swiper-button {
+  cursor: pointer;
+}
+
+/* Header logo/nav overlays the hero (Elementor JS normally sets position:absolute) */
+.elementor-location-header {
+  position: relative;
+  z-index: 200;
+}
+#stickyheaders {
+  position: absolute !important;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 199;
+  top: 48px;
+  background: transparent;
+}
+@media (max-width: 1024px) {
+  #stickyheaders {
+    top: 8px;
+  }
+}
+
+/* Full uncropped team photos: fit the whole composition in the square slot */
+.team-photo-uncropped .elementor-image-box-img img {
+  object-fit: contain;
+  object-position: center center;
+  background: #1a1a1a;
+}
+
+/* 7th card matches the 3-up team grid */
+.elementor-element-blossoms {
+  width: var(--container-widget-width, calc(33.33% - 16px));
+  max-width: calc(33.33% - 16px);
+  --container-widget-width: calc(33.33% - 16px);
+  --container-widget-flex-grow: 0;
+}
+.elementor-element-blossoms .elementor-image-box-wrapper {
+  text-align: start;
+}
+@media (max-width: 767px) {
+  .elementor-element-blossoms {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* Don't let stripped forms look broken */
+form button[type="submit"], form input[type="submit"] {
+  cursor: default;
+}
+
+/* Elementor entrance animations hide content until JS runs */
+.elementor-invisible {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* 7th card title matches the other team names */
+.elementor-element-blossoms .elementor-image-box-title {
+  margin-bottom: 8px;
+  font-family: "Prompt", Sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--e-global-color-primary);
+}
+.elementor-element-blossoms .elementor-image-box-wrapper .elementor-image-box-img {
+  width: 100%;
+}
