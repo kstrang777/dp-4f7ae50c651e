@@ -105,6 +105,7 @@
 /* Extra team cards match the 3-up grid and official typography */
 .elementor-element-blossoms,
 .elementor-element-kyle-anderson,
+.elementor-element-andrew-streeter,
 .elementor-element-little-dog {
   width: var(--container-widget-width, calc(33.33% - 16px));
   max-width: calc(33.33% - 16px);
@@ -113,11 +114,13 @@
 }
 .elementor-element-blossoms .elementor-image-box-wrapper,
 .elementor-element-kyle-anderson .elementor-image-box-wrapper,
+.elementor-element-andrew-streeter .elementor-image-box-wrapper,
 .elementor-element-little-dog .elementor-image-box-wrapper {
   text-align: start;
 }
 .elementor-element-blossoms .elementor-image-box-title,
 .elementor-element-kyle-anderson .elementor-image-box-title,
+.elementor-element-andrew-streeter .elementor-image-box-title,
 .elementor-element-little-dog .elementor-image-box-title {
   margin-bottom: 8px;
   font-family: "Prompt", Sans-serif;
@@ -127,7 +130,8 @@
   letter-spacing: 2px;
   color: var(--e-global-color-primary);
 }
-.elementor-element-kyle-anderson .elementor-image-box-description {
+.elementor-element-kyle-anderson .elementor-image-box-description,
+.elementor-element-andrew-streeter .elementor-image-box-description {
   font-family: "Poppins", Sans-serif;
   font-size: 14px;
   font-weight: 400;
@@ -137,12 +141,14 @@
 }
 .elementor-element-blossoms .elementor-image-box-wrapper .elementor-image-box-img,
 .elementor-element-kyle-anderson .elementor-image-box-wrapper .elementor-image-box-img,
+.elementor-element-andrew-streeter .elementor-image-box-wrapper .elementor-image-box-img,
 .elementor-element-little-dog .elementor-image-box-wrapper .elementor-image-box-img {
   width: 100%;
 }
 @media (max-width: 767px) {
   .elementor-element-blossoms,
   .elementor-element-kyle-anderson,
+  .elementor-element-andrew-streeter,
   .elementor-element-little-dog {
     width: 100%;
     max-width: 100%;
